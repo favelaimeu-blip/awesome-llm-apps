@@ -25,6 +25,14 @@ Works with Claude, Gemini, GPT, DeepSeek, Llama, Qwen and other open-source mode
 
 </div>
 
+> [!NOTE]
+> **Enhanced fork maintained by [@favelaimeu-blip](https://github.com/favelaimeu-blip).**
+> The local travel agent now runs SerpAPI research before planning and preserves
+> all four research instructions, fixing
+> [upstream issue #950](https://github.com/Shubhamsaboo/awesome-llm-apps/issues/950).
+> [Focused fix branch](https://github.com/favelaimeu-blip/awesome-llm-apps/tree/fix/local-travel-research-flow) ·
+> [Star this fork](https://github.com/favelaimeu-blip/awesome-llm-apps/stargazers)
+
 <table>
   <tr>
     <td width="33.3%" align="center">
